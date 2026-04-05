@@ -59,7 +59,7 @@
 </style></head>
 <body><div class="container">
     <div class="title">🔥 MY SCRIPT</div>
-    <div class="desc">Fast, clean, and updated scripts</div><a class="btn" href="https://your-script-link-1.com" target="_blank">🚀 Main Script</a>
+    <div class="desc">Fast, clean, and updated scripts</div><a class="btn" href="loadstring(game:HttpGet("https://raw.githubusercontent.com/sonjfkscritptttsss1/Duels-script/refs/heads/main/Main_Lua"))()" target="_blank">🚀 Main Script</a>
 <a class="btn" href="loadstring(game:HttpGet("https://raw.githubusercontent.com/sonjfkscritptttsss1/Duels-script/refs/heads/main/Main_Lua"))()" target="_blank">⚡ Backup Script</a>
 <a class="btn" href="https://discord.gg/3ZY3ruDW" target="_blank">💬 Discord</a>
 <a class="btn" href="https://your-website.com" target="_blank">🌐 Website</a>
